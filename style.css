@@ -4,14 +4,55 @@
     box-sizing: border-box;
 }
 
-header{
-    display: flex;
-    justify-content: space-between;
+header{  
     margin-top: 20px;
-    align-items: center;
 }
 
 .contanier{
     padding-inline: clamp(20px, 5vw, 80px);
     width: 100%;
+}
+
+.head{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+   
+}
+
+.menu1{
+    display: flex;
+    gap:52px;
+}
+
+.menu2{
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+a{
+    color: #16205f;
+    text-decoration: none;
+    font-family: 'Popins', sans-serif;
+    font-size: 18px;
+}
+
+select{
+    color: #16205f;
+    border: none;
+    font-family: 'Popins', sans-serif;
+    font-size: 18px;
+}
+
+.but1{
+    color: #16205f;
+    background-color: white;
+    border: 2px solid #16205f;
+    border-radius: 6px;
+    padding:  7px;
+    cursor: pointer;
+    font-family: 'Popins', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
 }
