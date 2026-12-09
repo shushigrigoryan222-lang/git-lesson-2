@@ -5,7 +5,8 @@
 }
 
 header{  
-    margin-top: 20px;
+    padding: 20px;
+    border-bottom: 1px solid #E1E1E1;
 }
 
 .contanier{
@@ -55,4 +56,27 @@ select{
     font-family: 'Popins', sans-serif;
     font-size: 18px;
     font-weight: 600;
+}
+
+.sect1{
+    display: flex;
+    gap:50px ;
+}
+
+.box1{
+    margin-top: 107px;
+    background-color: red;
+    display: flex;
+    flex-direction: column;
+    padding: 51px;
+    gap: 30px;
+    margin-bottom: 60px;
+    
+}
+
+.img1{
+    margin-top: 37px; 
+    aspect-ratio: 1/1;
+    width: clamp(200px, 50vw, 600px);
+    
 }
