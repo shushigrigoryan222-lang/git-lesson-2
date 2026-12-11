@@ -60,23 +60,56 @@ select{
 
 .sect1{
     display: flex;
-    gap:50px ;
+    gap: 80px;
+    position: relative; 
 }
 
 .box1{
     margin-top: 107px;
-    background-color: red;
+    background-color: white;
     display: flex;
     flex-direction: column;
     padding: 51px;
     gap: 30px;
-    margin-bottom: 60px;
-    
+    margin-bottom: 90px;
+    position: absolute;
+    right: 67px;
+    padding: 250px 15px;
 }
 
 .img1{
     margin-top: 37px; 
     aspect-ratio: 1/1;
     width: clamp(200px, 50vw, 600px);
+    right: 500px;
     
 }
+
+h1{
+    font-size: 64px;
+    font-weight: 600;
+}
+
+.case{
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px;
+    
+}
+
+.sect2{
+    display: flex;
+    margin-top: 50px;
+}
+
+h3{
+    font-size:28px;
+    font-weight: 600;
+}
+
+p{
+    font-weight: 400;
+    font-size: 18px;
+}
+
